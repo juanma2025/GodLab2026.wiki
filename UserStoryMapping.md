@@ -1,1 +1,1 @@
-<img width="831" height="867" alt="Captura de pantalla 2026-09-05 140441" src="https://github.com/user-attachments/assets/89353b50-42f5-4438-a4fe-39831ee4bc6e" />
+<img width="2016" height="2100" alt="Gemini_Generated_Image_fi9pd8fi9pd8fi9p" src="https://github.com/user-attachments/assets/79b7165a-df41-4fcf-a848-eb7291e320d3" />
